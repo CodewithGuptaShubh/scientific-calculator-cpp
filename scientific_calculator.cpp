@@ -41,6 +41,7 @@ int modulus_(int num1,int num2){
     if(num2==0){
         cout<<"Error: Division by zero"<<endl;
         return 0;
+    
     }
     return num1%num2;
 }
@@ -146,6 +147,7 @@ int main (){
             default:
                     cout<<"invalid choice"<<endl;
           }
+          cout<<"Have a good day!"<<endl;
 
         }
         return 0;
